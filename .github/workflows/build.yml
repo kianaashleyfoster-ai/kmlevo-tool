@@ -7,9 +7,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: kmlevo-tool/kmlevo-tool
 
     steps:
       - uses: actions/checkout@v4
@@ -21,17 +18,14 @@ jobs:
           distribution: 'temurin'
           cache: gradle
 
-      - name: Clean up old files
-        run: rm -rf app/src/main/java/com/orbital app/src/main/java/com/kmlevo/tool/ui
-
       - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+        run: chmod +x kmlevo-tool/kmlevo-tool/gradlew
 
       - name: Build Debug APK
-        run: ./gradlew assembleDebug
+        run: cd kmlevo-tool/kmlevo-tool && ./gradlew assembleDebug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: KMLEVO-Tool-v7-Debug
-          path: app/build/outputs/apk/debug/*.apk
+          path: kmlevo-tool/kmlevo-tool/app/build/outputs/apk/debug/*.apk
