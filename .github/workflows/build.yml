@@ -17,7 +17,7 @@ jobs:
           cache: gradle
 
       - name: Grant execute permission for gradlew
-        run: chmod +x kmlevo-tool/kmlevo-tool/gradlew
+        run: chmod +x kmlevo-tool/gradlew
 
       - name: Build with Gradle
         run: cd kmlevo-tool/kmlevo-tool && ./gradlew assembleDebug
