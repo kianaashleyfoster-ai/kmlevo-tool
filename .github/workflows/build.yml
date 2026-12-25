@@ -2,34 +2,36 @@ name: Build KMLEVO APK
 
 on:
   push:
-    branches: [ "main" ]
-  workflow_dispatch:
+    branches: [ main ]
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kmlevo-tool/kmlevo-tool
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Set up JDK 17
+      - uses: actions/checkout@v4
+      
+      - name: set up JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
+          cache: gradle
 
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.7'
+      - name: Clean up old files
+        run: rm -rf app/src/main/java/com/orbital app/src/main/java/com/kmlevo/tool/ui
 
-      - name: Build with Gradle
-        working-directory: ./kmlevo-tool
-        run: gradle assembleDebug
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
 
-      - name: Upload APK
+      - name: Build Debug APK
+        run: ./gradlew assembleDebug
+
+      - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: app-debug
-          path: kmlevo-tool/app/build/outputs/apk/debug/app-debug.apk
+          name: KMLEVO-Tool-v7-Debug
+          path: app/build/outputs/apk/debug/*.apk
