@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: kmlevo-tool/kmlevo-tool/kmlevo-tool
+        working-directory: kmlevo-tool/kmlevo-tool
 
     steps:
       - uses: actions/checkout@v4
