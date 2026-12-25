@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">KMLEVO Tool</string>
+    <string name="app_name_long" translatable="false">KMLEVO Tool - Advanced Automation & VPN</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to KMLEVO Tool</string>
+    <string name="onboarding_description">Your advanced automation toolkit with secure VPN connectivity.</string>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="vpn">VPN</string>
+    <string name="automation">Automation</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+
+    <!-- Buttons -->
+    <string name="get_started">Get Started</string>
+    <string name="login">Login</string>
+    <string name="setup_vpn">Setup VPN</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+
+    <!-- Feature labels -->
+    <string name="feature_vpn">VPN Connection</string>
+    <string name="feature_vpn_desc">Secure WireGuard-powered VPN</string>
+    <string name="feature_automation">Automation</string>
+    <string name="feature_automation_desc">Background data synchronization</string>
+    <string name="feature_security">Security</string>
+    <string name="feature_security_desc">Biometric authentication</string>
+    <string name="feature_sync">Sync</string>
+    <string name="feature_sync_desc">Cloud data synchronization</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="version">Version 7.0.0</string>
+
+    <!-- Permissions -->
+    <string name="permission_network">Network Access</string>
+    <string name="permission_network_desc">Allow KMLEVO Tool to access the internet for updates and features.</string>
+    <string name="permission_vpn">VPN Service</string>
+    <string name="permission_vpn_desc">Required for secure virtual private network connections.</string>
+</resources>
