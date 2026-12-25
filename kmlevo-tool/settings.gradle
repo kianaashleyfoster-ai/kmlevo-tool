@@ -15,5 +15,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Orbital"
 include ':app'
-enableFeatureCapture("org.gradle.unsafe.watch-fs")
-enableFeatureCapture("org.gradle.unsafe.configuration-cache")
