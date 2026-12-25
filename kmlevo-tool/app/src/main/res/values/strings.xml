@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">KMLEVO Tool</string>
-    <string name="app_name_long" translatable="false">KMLEVO Tool - Advanced Automation & VPN</string>
+    <string name="app_name_long" translatable="false">KMLEVO Tool - Advanced Automation &amp; VPN</string>
 
     <!-- Onboarding -->
     <string name="onboarding_title">Welcome to KMLEVO Tool</string>
